@@ -1,0 +1,107 @@
+{
+    //  
+    // basic settings
+    "layer"    : "top",
+    "output"   : ["eDP-1", "HDMI-A-1"],
+    "position" : "top",
+    "spacing"  : 15,
+
+    "margin-right" : 10,
+    "margin-left"  : 10,
+
+    "reload_style_on_change" : true,
+ 
+
+    // LOADING MODULES
+    "modules-left"   : ["hyprland/workspaces"],
+
+    "modules-center" : ["clock"],
+
+    "modules-right"  : [
+        "pulseaudio",
+        "network",
+        "temperature",
+        "battery",
+        "custom/menu"
+    ],
+
+
+    // DEFINE MODULES
+    // left mods
+    "custom/wofi": {
+        "format" : " 󰣇 ",
+
+        "on-click" : "wofi --show drun"  
+    },
+
+    "hyprland/workspaces" : {
+        "all-outputs" : true,
+
+        "format" : "{icon}",
+        "format-icons": {
+            "default" : " ",
+            "urgent"  : "O ",
+            "active"  : " " // 
+        },
+
+        "persistent-workspaces": {
+            "*" : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+        }
+    },
+
+
+    // cent mods
+    "clock": {
+        "interval" : 60,
+
+        "format" : "{:%H:%M   %d %b}"
+    },
+
+
+
+    // right mods
+    "pulseaudio" : {
+        "format": "{volume}%  {icon} ",
+        "format-muted": "--%  {icon} ",
+
+        "format-icons": {
+            "default": ["󰖀", ""],
+            "default-muted": "󰖁",
+            "headphone": "󰋋",
+            "headphone-muted": "󰟎"
+        }
+    },
+
+    "network": {
+        "interval" : 30,
+
+        "format"       : "{essid}  {icon}",
+        "format-icons" : ["󰤯 ", "󰤟 ", "󰤢 ", "󰤥 ", "󰤨 "]
+    },
+
+    "battery": {
+        "bat"      : "BAT0",
+        "interval" : 3,
+
+        "tooltip-format" : "{timeTo}",
+ 
+        "states": {
+            "warning"  : 30,
+            "critical" : 15
+        },
+
+        "format"          : "{capacity}% {icon}",
+        "format-charging" : "{capacity}% 󱐋{icon}", 
+
+        // auto format
+        "format-icons" : ["  ", " ", " ", " ", " "]
+    },
+
+    "temperature": {
+        "format" : "{temperatureC}°C "
+    },
+
+    "custom/menu": {
+        "format" : "󰍜 "
+    }
+}
