@@ -1,0 +1,14 @@
+# ~/.config/wofi/config
+show=drun
+width=1000
+height=500
+location=center
+always_parse_args=true
+show_all=false
+print_command=true
+layer=overlay
+allow_images=true
+image_size=32
+insensitive=true
+no_actions=true
+normal_window=true

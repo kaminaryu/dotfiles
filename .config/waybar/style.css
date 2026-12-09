@@ -1,0 +1,40 @@
+* {
+    font-size: 16px;
+    color: #fff;
+}
+
+
+window#waybar {
+    background-color: transparent;
+}
+
+
+#battery {
+    background-color: purple;
+    padding: 5px;
+}
+
+#battery.warning {
+    background-color: indianred;
+}
+
+#battery.critical {
+    background-color: red;
+}
+
+
+#custom-wofi {
+    font-size: 25px;
+    background-color: gray;
+    padding-right: 0.25em;
+}
+
+
+#workspaces button.active {
+    background-color: #690069;
+}
+
+
+#workspaces button.urgent {
+    background-color: #ff0000;
+}
