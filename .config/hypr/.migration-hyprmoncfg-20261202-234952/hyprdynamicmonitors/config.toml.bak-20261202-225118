@@ -1,0 +1,52 @@
+[general]
+destination = "$HOME/.config/hypr/monitors.conf"
+
+[power_events]
+
+[power_events.dbus_query_object]
+path = "/org/freedesktop/UPower/devices/line_power_ACAD"
+
+[[power_events.dbus_signal_match_rules]]
+object_path = "/org/freedesktop/UPower/devices/line_power_ACAD"
+
+
+[profiles.Extend]
+config_file = "/home/napsta/.config/hyprdynamicmonitors/hyprconfigs/Extend.go.tmpl"
+config_file_type = "template"
+[profiles.Extend.conditions]
+
+[[profiles.Extend.conditions.required_monitors]]
+description = "Chimei Innolux Corporation 0x153B"
+monitor_tag = "monitor0"
+
+[[profiles.Extend.conditions.required_monitors]]
+description = "AOC 24G4 12VQ5HA046806"
+monitor_tag = "monitor1"
+
+
+[profiles.DefaultDualScreen_ExtraLeft]
+config_file = "/home/napsta/.config/hyprdynamicmonitors/hyprconfigs/DefaultDualScreen_ExtraLeft.go.tmpl"
+config_file_type = "template"
+[profiles.DefaultDualScreen_ExtraLeft.conditions]
+
+[[profiles.DefaultDualScreen_ExtraLeft.conditions.required_monitors]]
+description = "Chimei Innolux Corporation 0x153B"
+monitor_tag = "monitor0"
+
+[[profiles.DefaultDualScreen_ExtraLeft.conditions.required_monitors]]
+description = "ViewSonic Corporation VA2432 100Hz W33243681784"
+monitor_tag = "monitor1"
+
+
+[profiles.SecondOnLeft]
+config_file = "/home/napsta/.config/hyprdynamicmonitors/hyprconfigs/SecondOnLeft.go.tmpl"
+config_file_type = "template"
+[profiles.SecondOnLeft.conditions]
+
+[[profiles.SecondOnLeft.conditions.required_monitors]]
+description = "Chimei Innolux Corporation 0x153B"
+monitor_tag = "monitor0"
+
+[[profiles.SecondOnLeft.conditions.required_monitors]]
+description = "ASUSTek COMPUTER INC VA259HGA TALMTF072632"
+monitor_tag = "monitor1"
